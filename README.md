@@ -7,7 +7,7 @@
 The software helps recover important documents, photos, videos, audio files and other data lost due to accidental deletion, formatting, partition loss, system crashes or storage device errors. With advanced scanning algorithms, AI-powered recovery recommendations and file preview capabilities, users can locate and restore important data through an intuitive interface.
 
 ---
-[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](#)
+[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](../../releases/latest))
 
 ### Key Features
 
